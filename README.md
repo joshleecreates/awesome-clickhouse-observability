@@ -79,6 +79,7 @@ Ordered newest to oldest.
 | Date | Link | Description |
 |---|---|---|
 | 2026-04 | [Our vision for the ClickHouse Grafana plugin (ClickHouse)](https://clickhouse.com/blog/grafana-plugin-vision) | Roadmap for out-of-the-box OTel and Kubernetes dashboards so teams go from ingestion to usable dashboards in minutes. |
+| 2026-07 | [OpenSearch, Loki, Quickwit and ClickHouse: Which Platform Should You Choose for Logs and Observability in 2026? (Alexandre Vazquez)](https://alexandre-vazquez.com/opensearch-loki-quickwit-clickhouse-observability-2026/) | Compares the four log backends by storage model, indexing, full-text search and cost, placing ClickHouse as the fit for structured, high-volume aggregate queries rather than rare-string search. |
 | 2025-11 | [Beyond sampling: petabyte-scale logs without losing data (ClickHouse)](https://clickhouse.com/resources/engineering/managing-petabyte-scale-logs-without-sampling) | Argues sampling was a workaround for search-based architecture limits, using Anthropic's Claude 3/3.5 scaling as the case study. |
 | 2025-11 | [Best Open Source Observability Solutions (ClickHouse)](https://clickhouse.com/resources/engineering/best-open-source-observability-solutions) | Critique of the "best-of-breed" LGTM siloed stack versus a unified columnar approach. |
 | 2025-09 | [Best Open-Source Observability Platforms in 2026 (Parseable)](https://www.parseable.com/blog/ten-best-open-source-observability-platforms-2026) | Decision guide mapping platforms to team needs across telemetry signals and cost tolerance. |
