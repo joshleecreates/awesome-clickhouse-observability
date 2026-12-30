@@ -34,6 +34,7 @@ A collection of awesome resources for ClickHouse-powered observability. Includes
 | [Jaeger](https://www.jaegertracing.io/) | OSS | CNCF distributed tracing platform (originally from Uber) that supports ClickHouse as an experimental storage backend behind a feature gate, alongside Cassandra, Elasticsearch, and OpenSearch. |
 | [Last9](https://last9.io/) | SaaS, BYOC | Offers 100% unsampled ClickHouse-powered tracing plus a control plane that manages telemetry at runtime without redeployments. |
 | [Measure](https://measure.sh/) | OSS, SaaS | Open source mobile app monitoring and crash reporting (a Firebase Crashlytics alternative) for Android, iOS, Flutter, and React Native, capturing crashes, ANRs, traces, network activity, and session replays with ClickHouse for storage; run self-hosted or on Measure Cloud. |
+| [Orvo](https://orvo.sh/) | OSS, SaaS | OpenTelemetry logs, metrics and traces stored in ClickHouse, with deployment comparisons and host monitoring. Docker Compose self-hosting is experimental. |
 | [Phare](https://phare.io/) | SaaS | Website and API uptime monitoring with performance visualization based on ClickHouse. |
 | [PostHog](https://posthog.com/) | OSS, SaaS | Product analytics suite with error tracking that automatically connects errors to sessions, recordings, and feature flags. |
 | [Sentry](https://sentry.io/) | OSS, SaaS | Error tracking and metrics platform that uses ClickHouse as its storage layer. |
